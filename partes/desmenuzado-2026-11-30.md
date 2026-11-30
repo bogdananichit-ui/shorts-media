@@ -19,3 +19,8 @@
 
 ## Para el capitán en Studio
 - Nada.
+
+## 20:33Z — reintento 1 de 3
+- ElevenLabs sigue igual: 319.148 de 320.281 caracteres usados y estado **past_due**.
+- No se ha generado voz.
+- Reintento 2 de 3 a las 22:34Z (`trig_016jUoqY…`).
