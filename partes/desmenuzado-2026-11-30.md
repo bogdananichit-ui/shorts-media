@@ -24,3 +24,8 @@
 - ElevenLabs sigue igual: 319.148 de 320.281 caracteres usados y estado **past_due**.
 - No se ha generado voz.
 - Reintento 2 de 3 a las 22:34Z (`trig_016jUoqY…`).
+
+## 22:35Z — reintento 2 de 3
+- Sin cambios: 319.148 de 320.281 caracteres usados y estado **past_due**.
+- No se ha generado voz.
+- El reintento 3 de 3, el último, es a las 00:35Z del 1 dic.
