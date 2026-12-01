@@ -1,6 +1,6 @@
 # Parte · Desmenuzado · 30 nov 2026
 
-**⚠️ ElevenLabs no se ha renovado: la suscripción está en «past_due» (pago pendiente). El usuario tiene que revisar el cobro en ElevenLabs.**
+**⚠️ EL PAGO DE ELEVENLABS SIGUE PENDIENTE (estado «past_due» el 1 dic a las 00:37Z, tras 4 comprobaciones). EL USUARIO TIENE QUE REVISAR EL COBRO EN ELEVENLABS. El lote s53–s60 se graba en cuanto el capitán o el usuario lo pidan.**
 
 ## 18:31Z: intento de grabar el lote del 30 nov
 - **`account_get_usage`:** 319.148 de 320.281 caracteres usados; quedan 1.133.
@@ -29,3 +29,9 @@
 - Sin cambios: 319.148 de 320.281 caracteres usados y estado **past_due**.
 - No se ha generado voz.
 - El reintento 3 de 3, el último, es a las 00:35Z del 1 dic.
+
+## 1 dic, 00:37Z — reintento 3 de 3 (el último)
+- Sin cambios: 319.148 de 320.281 caracteres usados y estado **past_due**.
+- No se ha generado voz y no hay más reintentos programados.
+- **Lote s53–s60 listo para grabar:** guiones, escenas, metadatos y pasos en `lote_30nov.md`. Hay que hacerlo cuando ElevenLabs se renueve y el capitán o el usuario lo pidan.
+- **Cobertura del canal:** programado hasta el 21 dic, más C27 el 26 dic. **Del 22 al 25 dic, vacío** hasta que se grabe el lote.
